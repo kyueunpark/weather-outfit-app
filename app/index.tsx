@@ -1,9 +1,17 @@
-import { View, Text } from 'react-native';
+import { useEffect } from 'react';
+import { router } from 'expo-router';
+import { loadGender } from '@/storage/userPrefs';
 
 export default function Index() {
-  return (
-    <View style={{ flex: 1, alignItems: 'center', justifyContent: 'center' }}>
-      <Text>Loading...</Text>
-    </View>
-  );
+  useEffect(() => {
+    loadGender().then((gender) => {
+      if (gender) {
+        router.replace('/home');
+      } else {
+        router.replace('/gender-select');
+      }
+    });
+  }, []);
+
+  return null;
 }
