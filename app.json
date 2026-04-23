@@ -5,7 +5,7 @@
     "scheme": "weather-outfit-app",
     "version": "1.0.0",
     "orientation": "portrait",
-    "platforms": ["ios"],
+    "platforms": ["ios", "web"],
     "plugins": [
       "expo-router",
       [

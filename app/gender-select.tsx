@@ -7,7 +7,7 @@ import { Gender } from '@/types';
 export default function GenderSelectScreen() {
   const select = async (gender: Gender) => {
     await saveGender(gender);
-    router.replace('/home');
+    router.push('/home');
   };
 
   return (
